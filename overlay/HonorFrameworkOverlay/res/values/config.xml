@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Four modes verified by the stock display HAL: 60/90/120/185 Hz. -->
+    <integer name="config_defaultRefreshRate">185</integer>
+    <integer name="config_defaultPeakRefreshRate">185</integer>
+    <bool name="config_showNavigationBar">true</bool>
+    <!-- Standard compositor modes; do not advertise Xiaomi vendor color modes. -->
+    <integer-array name="config_availableColorModes">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </integer-array>
+    <bool name="config_setColorTransformAccelerated">true</bool>
+    <!-- Stock 155 product_h frameworkResOverlay, native 1272x2800 variant. -->
+    <string name="config_mainBuiltInDisplayCutout" translatable="false">M-35.5,0h71v135h-71</string>
+    <string name="config_mainDisplayShape" translatable="false">M0,122C0,54.6 54.6,0 122,0L1150,0C1217.4,0 1272,54.6 1272,122L1272,2680C1272,2746.3 1218.3,2800 1152,2800L120,2800C53.7,2800 0,2746.3 0,2680Z</string>
+    <dimen name="rounded_corner_radius_top">40dp</dimen>
+    <dimen name="rounded_corner_radius_bottom">34.4dp</dimen>
+    <dimen name="status_bar_height_default">135px</dimen>
+    <dimen name="status_bar_height_portrait">135px</dimen>
+</resources>

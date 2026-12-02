@@ -1,0 +1,2 @@
+# Intentionally empty: pending dependency-closed vendor extraction.
+# Candidate inventory lives in stock-reference; this is not a complete blob list.

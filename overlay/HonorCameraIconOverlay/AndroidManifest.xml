@@ -1,0 +1,8 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.hihonor.camera.overlay.aperture_icon">
+    <application android:hasCode="false" />
+    <overlay
+        android:targetPackage="com.hihonor.camera"
+        android:isStatic="true"
+        android:priority="100" />
+</manifest>

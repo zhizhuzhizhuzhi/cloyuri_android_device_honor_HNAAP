@@ -1,0 +1,4 @@
+htee.version u:object_r:htee_version_prop:s0 exact string
+vendor.camera.aux.packagelist u:object_r:vendor_camera_prop:s0 exact string
+ro.vendor.qti.va_aosp.support u:object_r:vendor_exported_system_prop:s0 exact bool
+ro.vendor.qti.va_odm.support u:object_r:vendor_exported_odm_prop:s0 exact bool

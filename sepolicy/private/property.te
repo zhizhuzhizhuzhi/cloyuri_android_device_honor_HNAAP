@@ -1,0 +1,11 @@
+system_public_prop(htee_version_prop)
+set_prop(init, htee_version_prop)
+
+# Match Qualcomm's generic QCV capability-property definitions. These public
+# booleans are queried by both framework and vendor libraries.
+vendor_restricted_prop(vendor_exported_system_prop)
+vendor_restricted_prop(vendor_exported_odm_prop)
+get_prop(domain, vendor_exported_system_prop)
+get_prop(domain, vendor_exported_odm_prop)
+set_prop(vendor_init, vendor_exported_system_prop)
+set_prop(vendor_init, vendor_exported_odm_prop)

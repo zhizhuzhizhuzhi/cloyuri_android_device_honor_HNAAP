@@ -1,0 +1,4 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="org.cloyuri.honor.camera.permissions">
+    <permission android:name="com.hihonor.permission.HW_SERVICE_HOST" android:protectionLevel="signature|privileged" />
+    <application android:hasCode="false" />
+</manifest>

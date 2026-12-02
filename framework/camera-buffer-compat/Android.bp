@@ -1,0 +1,11 @@
+filegroup {
+    name: "honor_camera_buffer_compat_source",
+    srcs: ["buffer_compat.cpp"],
+}
+cc_library_shared {
+    name: "libhonor_camera_buffer_compat",
+    vendor: true,
+    srcs: [":honor_camera_buffer_compat_source"],
+    shared_libs: ["libdl", "liblog"],
+    cflags: ["-Wall", "-Wextra", "-Werror", "-DHONOR_BUFFER_CACHE_FIX"],
+}

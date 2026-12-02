@@ -1,0 +1,25 @@
+# Experimental HNAAP image package; boot and hardware are not validated.
+version 1
+flash boot
+flash init_boot
+flash dtbo
+flash vendor_boot
+flash --apply-vbmeta vbmeta
+reboot fastboot
+update-super
+flash system
+flash system_ext
+flash product
+flash vendor
+flash odm
+flash vendor_dlkm
+flash system_dlkm
+flash product_h
+flash ai_model
+flash ai_model_vendor
+flash cust
+flash preas
+flash version
+flash preload
+if-wipe erase userdata
+if-wipe erase metadata

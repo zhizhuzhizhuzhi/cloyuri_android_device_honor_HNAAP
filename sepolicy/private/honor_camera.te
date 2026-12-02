@@ -1,0 +1,39 @@
+# Original camera process has its own enforcing domain.
+type honor_camera_app, domain, coredomain;
+app_domain(honor_camera_app)
+priv_app_domain(honor_camera_app)
+net_domain(honor_camera_app)
+
+# Original image-processing bridge; no blanket permissive policy.
+type hwservicehost, domain, coredomain;
+type hwservicehost_exec, exec_type, system_file_type, file_type;
+type hwservicehost_service, service_manager_type;
+type servicehost_data_file, file_type, data_file_type, core_data_file_type;
+init_daemon_domain(hwservicehost)
+binder_use(hwservicehost)
+hwbinder_use(hwservicehost)
+add_service(hwservicehost, hwservicehost_service)
+allow honor_camera_app hwservicehost_service:service_manager find;
+binder_call(honor_camera_app, hwservicehost)
+binder_call(hwservicehost, honor_camera_app)
+binder_call(hwservicehost, system_server)
+binder_call(hwservicehost, cameraserver)
+binder_call(hwservicehost, surfaceflinger)
+allow hwservicehost { permission_service cameraserver_service surfaceflinger_service }:service_manager find;
+allow hwservicehost servicehost_data_file:dir create_dir_perms;
+allow hwservicehost servicehost_data_file:file create_file_perms;
+allow hwservicehost system_data_file:dir search;
+allow hwservicehost proc_meminfo:file r_file_perms;
+hal_client_domain(hwservicehost, hal_graphics_allocator)
+
+# AIDL clients for existing stock camera vendor services.
+hal_attribute(cfgsvr_aidl)
+hal_attribute(camResource_aidl)
+hal_client_domain(honor_camera_app, hal_cfgsvr_aidl)
+hal_client_domain(honor_camera_app, hal_camResource_aidl)
+hal_client_domain(hwservicehost, hal_cfgsvr_aidl)
+hal_client_domain(hwservicehost, hal_camResource_aidl)
+
+# Original stable motion HAL backs the OEM camera orientation API.
+hal_attribute(hnmotion)
+hal_client_domain(honor_camera_app, hal_hnmotion)

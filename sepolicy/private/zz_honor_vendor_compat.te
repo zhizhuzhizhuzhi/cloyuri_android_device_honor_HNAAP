@@ -1,0 +1,21 @@
+# Populate only the legacy vendor attributes for TEE types supplied by this tree.
+# Stock plat_pub_versioned.cil declares these attributes but cannot map them
+# without a matching system_ext policy.
+attribute system_teecd_202504;
+typeattribute system_teecd system_teecd_202504;
+attribute system_teecd_exec_202504;
+typeattribute system_teecd_exec system_teecd_exec_202504;
+attribute htee_version_prop_202504;
+typeattribute htee_version_prop htee_version_prop_202504;
+# The stock vendor policy supplies the AIDL server and transport rules.
+hal_attribute(libteec_aidl)
+hal_client_domain(system_teecd, hal_libteec_aidl)
+attribute iteec_service_202504;
+typeattribute iteec_service iteec_service_202504;
+
+# Stock vendor supplies perf2 binder transport rules for this exported domain.
+attribute vendor_perfservice_202504;
+typeattribute vendor_perfservice vendor_perfservice_202504;
+
+attribute hwservicehost_202504;
+typeattribute hwservicehost hwservicehost_202504;

@@ -1,0 +1,11 @@
+type vendor_perfservice, domain, coredomain;
+type vendor_perfservice_exec, exec_type, system_file_type, file_type;
+type vendor_perf_service, service_manager_type, app_api_service;
+init_daemon_domain(vendor_perfservice)
+binder_use(vendor_perfservice)
+binder_call(vendor_perfservice, system_server)
+binder_call(appdomain, vendor_perfservice)
+binder_call(system_server, vendor_perfservice)
+add_service(vendor_perfservice, vendor_perf_service)
+allow { appdomain -isolated_app_all } vendor_perf_service:service_manager find;
+allow { system_server surfaceflinger } vendor_perf_service:service_manager find;

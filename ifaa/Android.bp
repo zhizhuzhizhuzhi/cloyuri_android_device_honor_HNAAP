@@ -1,0 +1,10 @@
+java_library {
+    name: "org.ifaa.android.manager",
+    installable: true,
+    platform_apis: true,
+    libs: ["unsupportedappusage"],
+    srcs: [
+        "src/**/*.java",
+        "src/**/*.aidl",
+    ],
+}

@@ -1,0 +1,8 @@
+/system_ext/bin/tee_auth_daemon u:object_r:system_teecd_exec:s0
+/system_ext/bin/tee_adapter_daemon u:object_r:system_teecd_exec:s0
+
+/system_ext/bin/perfservice u:object_r:vendor_perfservice_exec:s0
+
+/system_ext/bin/HwServiceHost u:object_r:hwservicehost_exec:s0
+/data/img(/.*)? u:object_r:servicehost_data_file:s0
+/data/misc/hwpki(/.*)? u:object_r:data_misc_hwpki:s0

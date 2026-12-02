@@ -1,0 +1,13 @@
+cc_library_shared {
+    name: "libhonor_camera_buffer_trace",
+    vendor: true,
+    srcs: [":honor_camera_buffer_compat_source"],
+    shared_libs: ["libdl", "liblog"],
+    cflags: ["-Wall", "-Wextra", "-Werror"],
+}
+cc_binary {
+    name: "honor_camera_provider_trace_launcher",
+    vendor: true,
+    srcs: ["trace_launcher.cpp"],
+    cflags: ["-Wall", "-Wextra", "-Werror"],
+}

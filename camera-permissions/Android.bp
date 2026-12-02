@@ -1,0 +1,1 @@
+android_app { name: "HonorCameraPermissions", manifest: "AndroidManifest.xml", sdk_version: "current", certificate: "platform", system_ext_specific: true, }

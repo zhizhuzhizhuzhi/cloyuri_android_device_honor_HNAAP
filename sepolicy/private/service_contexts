@@ -1,0 +1,13 @@
+ITeecService u:object_r:iteec_service:s0
+IAdapterTeecService u:object_r:iteec_service:s0
+
+vendor.perfservice u:object_r:vendor_perf_service:s0
+
+com.hihonor.servicehost u:object_r:hwservicehost_service:s0
+
+# Qualcomm performance process also publishes the QSPM manager.
+vendor.qspmsvc u:object_r:vendor_perf_service:s0
+
+# Honor HUKS/SOTER keystore service hosted by com.hihonor.securityserver.
+com.hihonor.security.IHwKeystoreService u:object_r:honor_keystore_service:s0
+securityserver u:object_r:securityserver_service:s0

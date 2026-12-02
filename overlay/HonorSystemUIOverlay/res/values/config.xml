@@ -1,0 +1,9 @@
+<resources>
+    <!-- Micrometers per pixel: 25400 / measured physical vertical dpi 452.99362. -->
+    <item name="pixel_pitch" format="float" type="dimen">56.0714</item>
+    <dimen name="status_bar_padding_start">16dp</dimen>
+    <dimen name="status_bar_padding_end">16dp</dimen>
+    <!-- Default 20dp privacy-dot reserve is applied only on the right inset, making the
+         status bar right margin ~66px larger than the left. Content already has 16dp padding. -->
+    <dimen name="ongoing_appops_dot_min_padding">0dp</dimen>
+</resources>

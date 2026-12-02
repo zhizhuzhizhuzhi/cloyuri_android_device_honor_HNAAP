@@ -1,0 +1,1428 @@
+{
+  "path": "device/honor/HNAAP",
+  "repository": "cloyuri_android_device_honor_HNAAP",
+  "source_revision": "a163948940e823666e2656d376012027a19d8e71",
+  "excluded_files": [
+    {
+      "path": "README.md",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "debug/honor-usb-diag.sh",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "debug/init.honor-diag.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "debug/touch-query/Android.bp",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "debug/touch-query/touch_query.cpp",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "display/stock/HnNormalizedBrightnessMapping_160_490_6p83_1272_x_2800_project_HD217_ver_100.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "display/stock/LABCConfig_160_490_6p83_1272_x_2800_project_HD217_ver_100.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "display/stock/display_160_490_6p83_1272_x_2800_project_HD217_ver_100.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/blob-candidates.txt",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/device-facts.json",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/fstab.qcom",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/hal-inventory.json",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/kernel-module-files.txt",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/layout-boot.txt",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/modules-load.txt",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/android.hardware.bluetooth@aidl-service-qti.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/android.hardware.boot-service.qti.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/android.hardware.drm-service.clearkey.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/android.hardware.gatekeeper-service-qti.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/android.hardware.gnss-aidl-service-qti.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/android.hardware.health-service.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/android.hardware.power-service.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/android.hardware.powerstats-service.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/android.hardware.secure_element-service.qti.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/android.hardware.security.onekeymint-service-qti.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/android.hardware.security.secretkeeper-service-qti.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/android.hardware.sensors-service-multihal.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/android.hardware.thermal-service.qti.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/android.hardware.usb-service.qti.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/android.hardware.wifi-service.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/android.hardware.wifi.supplicant-service.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/aptouch_daemon.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/audiohalservice_qti.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/avf_qcvm_manager.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/bms_alarm.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/bms_auth.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/bms_behavior.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/bms_cycle.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/bms_event.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/bms_fg.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/bms_heating.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/bms_logcat.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/bms_nvm.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/bms_soc.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/bms_thermal.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/boringssl_self_test.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/bsoh.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/c2painternetservice.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/charger/init.charger.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/charger/init.startoff_usbcharger.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/cnd.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/dataadpl.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/dataqti.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/dcfd.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/dlsc.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/fusion_daemon_aidl.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/hexlpservice.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/hisecd.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/hlosminkdaemon.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/hostapd.android.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/hw/init.qcom.factory.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/hw/init.qcom.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/hw/init.qti.kernel.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/hw/init.qti.kernel.target.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/hw/init.qti.kernel.test.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/hw/init.qti.ufs.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/hw/init.target.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/ims-dataservice-daemon.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/ims_rtp_daemon.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/imsdaemon.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/init.audio.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/init.embmssl_server.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/init.honor.bt.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/init.honor.chrproduct.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/init.honor.debug.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/init.honor.device.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/init.honor.hawkeye.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/init.honor.lcd.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/init.honor.nfc.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/init.honor.os.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/init.honor.power.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/init.honor.security.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/init.honor.target.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/init.honor.thermal.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/init.honor.usb.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/init.honor.wcnss.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/init.hyperhold.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/init.manufacture.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/init.qccvendor.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/init.qt-service.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/init.qti.display_boot.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/init.qti.fm.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/init.qti.media.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/init.qti.qcv.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/init.tee.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/init.time_daemon.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/init.vendor.sensors.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/init.vendor.wlan.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/ipacm-diag.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/ipacm.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/loc-launcher.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/lowi-server.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/memtrack_qti.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/mfw.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/nfc-service-goodix.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/nfc-service-nxp.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/nfc-service-st.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/nicmd.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/odm_build_fingerprint.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/pcengineservice.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/port-bridge.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/powerct.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/poweropt-service.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/psy.usb.ready.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/qconfig.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/qcrilNrd.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/qesdk-manager.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/qguard.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/qmipriod.debug.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/qmipriod.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/qms.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/qseecomd.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/qspa_vendor.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/qttestservice.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/qwesd.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/shsusrd.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/smart_vrm_update.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/snapdragon_services.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/tlpd.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/trusteduilistener.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/usb_port.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/vendor.dpmd.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/vendor.honor.hardware.activity_recognition-service.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/vendor.honor.hardware.airenderlaunch-service.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/vendor.honor.hardware.aoservice-service.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/vendor.honor.hardware.biometrics.fingerprint-service.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/vendor.honor.hardware.biometrics.hwfacerecognize.aidlservice.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/vendor.honor.hardware.camera.dme-service.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/vendor.honor.hardware.hnblesensorhub.service.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/vendor.honor.hardware.hnchipsrv@service.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/vendor.honor.hardware.hwdisplay.displayengine.service.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/vendor.honor.hardware.hwdisplay.service.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/vendor.honor.hardware.hwfactoryinterface-service.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/vendor.honor.hardware.hwfs.service.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/vendor.honor.hardware.hwhiview.service.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/vendor.honor.hardware.hwupdate.service.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/vendor.honor.hardware.hyperhold.service.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/vendor.honor.hardware.iawareperf-service.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/vendor.honor.hardware.isf-service.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/vendor.honor.hardware.kds-service.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/vendor.honor.hardware.libteec-service.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/vendor.honor.hardware.lights.service.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/vendor.honor.hardware.mdlogserviceaidl-service.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/vendor.honor.hardware.motion.service.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/vendor.honor.hardware.odp-service.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/vendor.honor.hardware.offlinealgo-service.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/vendor.honor.hardware.power-service.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/vendor.honor.hardware.sched.service.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/vendor.honor.hardware.security-service.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/vendor.honor.hardware.sensors.service.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/vendor.honor.hardware.sop-service.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/vendor.honor.hardware.tp.service.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/vendor.honor.hardware.wifi.service.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/vendor.qsap.mpamsvc.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/vendor.qsap.qapeservice.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/vendor.qsap.sensors.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/vendor.qti.MemHal-service.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/vendor.qti.adsprpc-guestos-service.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/vendor.qti.audio-adsprpc-service.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/vendor.qti.camera.provider-service_64.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/vendor.qti.cdsprpc-service.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/vendor.qti.diag.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/vendor.qti.fastrpc.pd-default-config.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/vendor.qti.hardware.alarm-service.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/vendor.qti.hardware.c2pa-aidl-service-qti.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/vendor.qti.hardware.capabilityconfigstore-service.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/vendor.qti.hardware.display.allocator-service.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/vendor.qti.hardware.display.color-service.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/vendor.qti.hardware.display.composer-service.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/vendor.qti.hardware.display.demura-service.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/vendor.qti.hardware.dsp-service.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/vendor.qti.hardware.minkipcbinder@1.0-service.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/vendor.qti.hardware.perf2-hal-service.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/vendor.qti.hardware.secureprocessor.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/vendor.qti.hardware.servicetrackeraidl-service.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/vendor.qti.hardware.trustedui-aidl-service-qti.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/vendor.qti.hardware.vibrator.service.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/vendor.qti.media.c2@1.0-service.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/vendor.qti.psiclient@1.0-service.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/vendor.qti.qspa-service.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/vendor.qti.qspmhal-service.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/vendor.qti.qtvm.proxyclient-service.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/vendor.qti.rmt_storage.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/vendor.qti.smp2p.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/vendor.qti.syshealthmon-service.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/vendor.qti.tftp.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/vendor.sensors.sscrpcd.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/vircamera.register.service.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/vircamera.switcher.service.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/vndservicemanager.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/vppservice.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/xmntn.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-init/xtra-daemon.rc",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-metadata.jsonl",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/compatibility_matrix.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/ImsRtpService-aidl.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/Manifest_IAGM.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/Manifest_IPAL.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/android.hardware.drm-service.clearkey.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/android.hardware.gatekeeper-service-qti.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/android.hardware.gnss-aidl-service-qti.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/android.hardware.health-service.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/android.hardware.powerstats-service.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/android.hardware.radio.config.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/android.hardware.radio.data.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/android.hardware.radio.messaging.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/android.hardware.radio.modem.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/android.hardware.radio.network.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/android.hardware.radio.sap.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/android.hardware.radio.sim.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/android.hardware.radio.voice.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/android.hardware.secure_element.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/android.hardware.security.onekeymint-service-qti.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/android.hardware.security.secretkeeper-service-qti.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/android.hardware.security.secureclock-service-qti.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/android.hardware.security.sharedsecret-service-qti.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/android.hardware.sensors-multihal.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/android.hardware.thermal-service.qti.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/android.hardware.usb-service.qti.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/android.hardware.wifi-service.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/android.hardware.wifi.hostapd.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/android.hardware.wifi.supplicant.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/audioeffectservice_qti.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/avf_qcvm_manager.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/bcs-ranging.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/bluetooth-finder.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/bluetooth_audio.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/bluetooth_hci.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/bluetooth_sar.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/boot-service.qti.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/bt_lmp_event-saidl.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/bttpi-saidl.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/c2_manifest_vendor.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/cacert-saidl.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/dataconnection-saidl.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/datafactoryservice-saidl.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/deviceinfo-saidl.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/dpm-saidl.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/fm_hci.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/imsdcservice-saidl.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/manifest_audiocorehal_default.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/manifest_audiocorehal_vir.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/manifest_btaudiocoreservices_qti.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/mapper.qti.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/memtrack_qti.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/mwqem-saidl.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/power.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/qcrilhook-saidl.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/qesdk-manager.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/qms-saidl.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/qspa/qspa-modem.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/qspa/qspa-nav.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/snapdragon_services.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/soundtrigger.qti.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vendor.honor.hardware.activity_recognition-service.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vendor.honor.hardware.airenderlaunch-service.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vendor.honor.hardware.aoservice-service.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vendor.honor.hardware.bdsmcdriver.service.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vendor.honor.hardware.biometrics.fingerprint-service.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vendor.honor.hardware.biometrics.hwfacerecognize.aidlservice.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vendor.honor.hardware.bluetoothex.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vendor.honor.hardware.camera.camResource.aidlservice.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vendor.honor.hardware.camera.cfgsvr.aidlservice.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vendor.honor.hardware.camera.dme.aidlservice.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vendor.honor.hardware.camera.hiaon.aidlservice.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vendor.honor.hardware.camera.resourcepool.aidlservice.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vendor.honor.hardware.gnss.dbd.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vendor.honor.hardware.hnblesensorhub.service.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vendor.honor.hardware.hncall.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vendor.honor.hardware.hncamera.aidlservice.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vendor.honor.hardware.hnchipsrvhertz.service.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vendor.honor.hardware.hnchipsrvlog.service.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vendor.honor.hardware.hnchipsrvsat.service.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vendor.honor.hardware.hnchipsrvssn.service.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vendor.honor.hardware.hnradio.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vendor.honor.hardware.hnsimradio.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vendor.honor.hardware.hwdisplay.service.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vendor.honor.hardware.hwfactoryinterface-service.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vendor.honor.hardware.hwfs.service.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vendor.honor.hardware.hwhiview.service.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vendor.honor.hardware.hwupdate.service.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vendor.honor.hardware.hyperhold.service.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vendor.honor.hardware.iawareperf-service.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vendor.honor.hardware.iawareperfpolicy-service.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vendor.honor.hardware.isf-service.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vendor.honor.hardware.kds.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vendor.honor.hardware.libteec-service.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vendor.honor.hardware.lights.service.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vendor.honor.hardware.mdlogservice-service.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vendor.honor.hardware.motion.service.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vendor.honor.hardware.offlinealgo.aidlservice.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vendor.honor.hardware.power-service.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vendor.honor.hardware.radio_radar.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vendor.honor.hardware.remotesim.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vendor.honor.hardware.sched.service.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vendor.honor.hardware.security-service.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vendor.honor.hardware.sensors.service.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vendor.honor.hardware.thermal-service.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vendor.honor.hardware.tp.service.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vendor.honor.hardware.wifi.service.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vendor.qti.MemHal.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vendor.qti.camera.aon-impl.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vendor.qti.camera.offlinecamera-impl.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vendor.qti.camera.provider.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vendor.qti.diag.hal.service.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vendor.qti.gnss-service.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vendor.qti.hardware.alarm.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vendor.qti.hardware.bluetooth.btavsprovider.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vendor.qti.hardware.bluetooth.xpanprovider.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vendor.qti.hardware.c2pa-aidl-service.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vendor.qti.hardware.capabilityconfigstore-service.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vendor.qti.hardware.data.connectionaidl.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vendor.qti.hardware.data.iwlandata.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vendor.qti.hardware.display.allocator-service.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vendor.qti.hardware.display.composer-service3_v4.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vendor.qti.hardware.display.demura-service.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vendor.qti.hardware.dsp-service.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vendor.qti.hardware.embmssl.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vendor.qti.hardware.hexlp-service.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vendor.qti.hardware.minkipcbinder-service.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vendor.qti.hardware.perf2.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vendor.qti.hardware.power.powermodule.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vendor.qti.hardware.qconfig-service.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vendor.qti.hardware.radio.am.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vendor.qti.hardware.radio.ims.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vendor.qti.hardware.radio.uim.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vendor.qti.hardware.servicetrackeraidl-service.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vendor.qti.hardware.tetheroffload.service.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vendor.qti.hardware.trustedui-aidl-service.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vendor.qti.hardware.vibrator.service.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vendor.qti.hardware.vpp-service.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vendor.qti.ims.factoryaidlservice.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vendor.qti.qccvndhal_aidl-service.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vendor.qti.qspa-service.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vendor.qti.qspmhal-service.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vendor.qti.syshealthmon-service.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vircamera.register.service.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest/vircamera.switcher.service.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest_alor.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "stock-reference/vendor-vintf/manifest_canoe.xml",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "tools/build-honor-camera-metadata.sh",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "tools/build-honor-services-priority.sh",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "tools/build-honor.sh",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "tools/check-stock-vintf.sh",
+      "reason": "OEM reference material or local build and debug tooling"
+    },
+    {
+      "path": "tools/launch-honor-common.py",
+      "reason": "OEM reference material or local build and debug tooling"
+    }
+  ],
+  "history": "Current source snapshot; upstream ancestry is not included."
+}

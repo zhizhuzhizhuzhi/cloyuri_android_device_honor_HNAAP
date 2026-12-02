@@ -1,0 +1,2 @@
+PRODUCT_MAKEFILES := $(LOCAL_DIR)/cloyuri_HNAAP.mk
+COMMON_LUNCH_CHOICES := cloyuri_HNAAP-cp2a-userdebug

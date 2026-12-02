@@ -1,0 +1,30 @@
+# HONOR SOTER (HUKS) & IFAA (HwIFAAService) SELinux policy.
+
+# HUKS keystore service registered by com.hihonor.securityserver (system_app).
+type honor_keystore_service, app_api_service, service_manager_type;
+add_service(system_app, honor_keystore_service)
+allow system_server honor_keystore_service:service_manager find;
+
+# Minimal securityserver binder for tee_auth_daemon CA certificate lookup.
+type securityserver_service, service_manager_type;
+add_service(system_app, securityserver_service)
+allow system_teecd securityserver_service:service_manager find;
+
+# Persistent HUKS keystore data directory.
+type data_misc_hwpki, file_type, data_file_type, core_data_file_type;
+allow system_app data_misc_hwpki:dir create_dir_perms;
+allow system_app data_misc_hwpki:file create_file_perms;
+
+# Allow HnPanPayService (priv_app) and HonorHuksService (system_app) to talk to
+# tee_auth_daemon (system_teecd) via ITeecService and read htee.version.
+binder_call({ priv_app system_app platform_app }, system_teecd)
+binder_call(system_teecd, { priv_app system_app platform_app })
+get_prop({ priv_app system_app platform_app }, htee_version_prop)
+
+# Allow tee_auth_daemon (system_teecd) to authenticate CA processes via /proc/<pid>
+# and accept shared memory fds (matches stock system_ext_sepolicy.cil).
+allow system_teecd { system_server system_app priv_app platform_app }:dir search;
+allow system_teecd { system_server system_app priv_app platform_app }:file r_file_perms;
+allow system_teecd { system_app priv_app platform_app }:fd use;
+allow system_teecd { system_app_data_file privapp_data_file }:file { read getattr };
+allow system_teecd packages_list_file:file r_file_perms;

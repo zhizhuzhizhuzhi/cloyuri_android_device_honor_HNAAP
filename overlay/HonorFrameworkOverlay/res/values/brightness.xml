@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <bool name="config_automatic_brightness_available">true</bool>
+  <bool name="config_evenDimmerEnabled">true</bool>
+  <integer name="config_autoBrightnessLightSensorRate">350</integer>
+  <integer name="config_autoBrightnessInitialLightSensorRate">350</integer>
+  <item name="config_screenBrightnessSettingMinimumFloat" type="dimen" format="float">0.000250000011874</item>
+  <item name="config_screenBrightnessSettingMaximumFloat" type="dimen" format="float">1.0</item>
+</resources>

@@ -1,0 +1,19 @@
+# Stock TEE authentication bridge, kept in its own enforcing domain.
+type system_teecd, domain, coredomain;
+type system_teecd_exec, exec_type, system_file_type, file_type;
+init_daemon_domain(system_teecd)
+binder_use(system_teecd)
+hwbinder_use(system_teecd)
+binder_call(system_teecd, system_server)
+allow system_teecd self:unix_stream_socket create_stream_socket_perms;
+allow system_teecd self:netlink_socket { create read getattr write setattr lock append bind connect getopt setopt shutdown map };
+allow system_teecd self:netlink_generic_socket { create read getattr write setattr lock append bind connect getopt setopt shutdown map };
+allow system_teecd proc_version:file r_file_perms;
+allow system_teecd system_data_file:dir search;
+allow system_server system_teecd:unix_stream_socket connectto;
+get_prop(system_teecd, htee_version_prop)
+
+# Names exported by the stock tee_auth_daemon and tee_adapter_daemon.
+type iteec_service, service_manager_type;
+add_service(system_teecd, iteec_service)
+allow { system_server platform_app system_app priv_app } iteec_service:service_manager find;

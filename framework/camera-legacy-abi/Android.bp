@@ -1,0 +1,9 @@
+cc_library_shared {
+    name: "libhonor_camera_legacy_abi",
+    system_ext_specific: true,
+    srcs: ["legacy_camera_service.cpp"],
+    shared_libs: ["libcamera_client", "libbinder", "libutils", "liblog", "libdl", "libcameracompatbilityinfo"],
+    compile_multilib: "64",
+    cflags: ["-Wall", "-Werror", "-Wno-unused-parameter"],
+    stl: "libc++",
+}

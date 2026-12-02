@@ -1,0 +1,10 @@
+# Feed the stock USB role action when Android brings up authenticated ADB.
+# No independent gadget, diagnostic shell, panic suppression or reboot timer.
+on property:sys.usb.ffs.ready=1
+    setprop vendor.set_usb_mode peripheral
+
+# HUKS/SOTER persistent keystore directory (matches stock init.honor.os.a53.rc).
+on post-fs-data
+    mkdir /data/misc/hwpki 0770 system system
+    mkdir /data/misc/hwpki/huks 0770 system system
+    restorecon_recursive /data/misc/hwpki

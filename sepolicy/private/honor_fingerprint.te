@@ -1,0 +1,4 @@
+# OEM fingerprint operation lifecycle uses touchscreen feature 2.
+# The original vendor policy supplies the service and Binder rules for this client.
+hal_attribute(tp_aidl)
+hal_client_domain(system_server, hal_tp_aidl)
