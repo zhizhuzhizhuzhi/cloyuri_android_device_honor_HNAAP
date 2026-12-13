@@ -1,12 +1,28 @@
-# Cloyuri OS for HONOR WIN (HNAAP)
+# HONOR WIN (HNAAP)
 
-Device tree for the HONOR WIN (AAP-AN00), targeting Android 17 and OEM 10.0.0.155 vendor firmware.
-The product is `cloyuri_HNAAP-cp2a-userdebug`.
+Cloyuri Android 17 uses the AAP-AN00 stock 10.0.0.155 platform. Shared SM8850
+CPU, runtime and scheduler settings live in `device/cloyuri/sm8850-common`.
+The HD217 display, tilt-to-wake sensor, pocket mode and cooling fan are selected
+by this product. Other products do not need to impersonate HNAAP.
 
-Sync using the `honor` manifest group. Building this device requires matching OEM inputs in
-`vendor/honor/HNAAP`, as referenced by the board and product makefiles, and the Cloyuri GApps
-prerequisites. The OEM images, proprietary libraries and OEM reference material are external
-dependencies. This repository contains device configuration, overlays and adaptation source.
+## Inputs
 
-The device's bring-up targets are the system, system_ext and product images. Keep the matched
-OEM boot chain. A source checkout by itself does not reproduce the full flashable product.
+Use the matching `vendor/honor/HNAAP` definitions and independently supplied
+OEM files. The product needs the stock partition set in `stock-155/`, matched
+vendor and ODM images in `prebuilt/`, and the proprietary modules named in
+Android.bp. The HD217 runtime in `display/runtime/honor-lux.jar` includes an
+OEM policy and is an external dependency. Do not mix firmware revisions or
+replace checksums just to make an unverified image pass.
+
+## Build and test
+
+From the Android root run
+
+```sh
+python3 device/honor/HNAAP/tools/test_package_fastboot.py
+bash build-cloyuri.sh --lunch cloyuri_HNAAP-cp2a-userdebug -- fastbootpackage
+```
+
+The packager validates the image digests, AVF exports and dynamic partition
+budget. This target retains its matching OEM boot chain. Read the package
+README before use. A passing packaging test does not verify boot or hardware.

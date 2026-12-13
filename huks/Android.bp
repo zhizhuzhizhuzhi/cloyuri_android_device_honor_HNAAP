@@ -1,15 +1,21 @@
+// SPDX-License-Identifier: Apache-2.0
+
+// Provides real installed certificate lookup independently of the OEM APK lifecycle.
+java_library {
+    name: "honor-tee-auth",
+    srcs: [
+        "src/com/hihonor/securityserver/HonorSecurityServer.java",
+        "tee-auth/**/*.java",
+    ],
+    libs: ["services.core"],
+    installable: true,
+}
+
+// Permission declarations are independent of the unmodified OEM APK.
 android_app {
-    name: "HonorHuksService",
-    srcs: ["src/**/*.java"],
-    manifest: "AndroidManifest.xml",
-    platform_apis: true,
+    name: "HonorSoterPermissions",
+    manifest: "permissions/AndroidManifest.xml",
     certificate: "platform",
-    privileged: true,
     system_ext_specific: true,
-    optimize: {
-        enabled: false,
-    },
-    dex_preopt: {
-        enabled: true,
-    },
+    sdk_version: "current",
 }

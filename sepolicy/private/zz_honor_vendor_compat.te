@@ -19,3 +19,7 @@ typeattribute vendor_perfservice vendor_perfservice_202504;
 
 attribute hwservicehost_202504;
 typeattribute hwservicehost hwservicehost_202504;
+
+# Stock vendor defines factory HAL transport; only system_server hosts the read-only broker.
+hal_attribute(factoryinterface)
+hal_client_domain(system_server, hal_factoryinterface)

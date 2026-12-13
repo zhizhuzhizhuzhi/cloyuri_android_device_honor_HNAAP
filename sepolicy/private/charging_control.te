@@ -1,0 +1,16 @@
+type charging_control, domain, coredomain;
+type charging_control_exec, exec_type, system_file_type, file_type;
+type sysfs_charging_control, fs_type, sysfs_type, charging_control_node;
+typeattribute charging_control charging_control_client;
+init_daemon_domain(charging_control)
+system_internal_prop(charging_control_config_prop)
+system_internal_prop(charging_control_status_prop)
+set_prop(system_app, charging_control_config_prop)
+set_prop(charging_control, charging_control_config_prop)
+set_prop(charging_control, charging_control_status_prop)
+get_prop(system_app, charging_control_status_prop)
+allow charging_control sysfs:dir search;
+allow charging_control sysfs:lnk_file read;
+allow charging_control sysfs_power:dir search;
+allow charging_control sysfs_power:file r_file_perms;
+allow charging_control sysfs_charging_control:file rw_file_perms;

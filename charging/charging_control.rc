@@ -1,0 +1,13 @@
+service charging_control /system_ext/bin/charging_control_service
+    class late_start
+    user system
+    group system
+    disabled
+    restart_period 5
+
+on property:sys.boot_completed=1
+    restorecon /sys/devices/virtual/hw_power/interface/enable_charger
+    start charging_control
+
+on property:sys.shutdown.requested=*
+    stop charging_control

@@ -1,5 +1,7 @@
 # Stock TEE authentication bridge, kept in its own enforcing domain.
-type system_teecd, domain, coredomain;
+# The OEM authenticator reads client /proc metadata across app MLS categories.
+# Match its stock MLS role; access remains restricted by the explicit TE rules.
+type system_teecd, domain, coredomain, mlstrustedsubject;
 type system_teecd_exec, exec_type, system_file_type, file_type;
 init_daemon_domain(system_teecd)
 binder_use(system_teecd)
@@ -16,4 +18,7 @@ get_prop(system_teecd, htee_version_prop)
 # Names exported by the stock tee_auth_daemon and tee_adapter_daemon.
 type iteec_service, service_manager_type;
 add_service(system_teecd, iteec_service)
-allow { system_server platform_app system_app priv_app } iteec_service:service_manager find;
+allow { system_server platform_app_all system_app priv_app } iteec_service:service_manager find;
+
+# TEE command transport consumes shared-memory FDs created by the authentication bridge.
+allow hal_libteec_aidl_server system_teecd:fd use;

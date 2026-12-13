@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<config>
+    <!-- Only this immutable, OEM-signed APK may join the platform's system UID. -->
+    <preinstalled-shared-uid package="com.hihonor.securityserver"
+        shareduid="android.uid.system"
+        apk="/system_ext/priv-app/HnSecurityServer/HnSecurityServer.apk"
+        certificateSha256="483013ce65e1b0e10ad76a2eb80409a2a2b8b35ebe81a33b1f6edd7facbd64dc" />
+    <privapp-permissions package="com.hihonor.securityserver">
+        <permission name="android.permission.MANAGE_USERS" />
+    </privapp-permissions>
+    <hidden-api-whitelisted-app package="com.hihonor.securityserver" />
+    <!-- OEM camera calls HONOR APIs supplied by the boot compatibility library. -->
+    <hidden-api-whitelisted-app package="com.hihonor.camera" />
+    <!-- Start the original HUKS component explicitly; unrelated stock features
+         remain disabled without changing the signed APK or its manifest. -->
+    <component-override package="com.hihonor.securityserver">
+        <component class=".HwSecurityService" enabled="false" />
+        <component class=".safetyctrl.SafetyCtrlService" enabled="false" />
+        <component class=".scenerecommend.HealthSceneRecommendService" enabled="false" />
+        <component class=".parentcontrol.ParentControlManagerService" enabled="false" />
+        <component class=".DeviceHealthService" enabled="false" />
+        <component class=".scenerecommend.CloudParaReceiver" enabled="false" />
+    </component-override>
+</config>

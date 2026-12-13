@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="org.cloyuri.honor.soterpermissions">
+    <permission android:name="com.hihonor.permission.ACCESS_HW_KEYSTORE"
+        android:protectionLevel="normal" />
+    <permission android:name="com.soter.permission.ACCESS_SOTER_KEYSTORE"
+        android:protectionLevel="normal" />
+    <application android:hasCode="false" android:allowBackup="false" />
+</manifest>

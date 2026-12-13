@@ -1,0 +1,8 @@
+cc_test {
+    name: "honor-rkp-probe",
+    gtest: false,
+    test_suites: ["device-tests"],
+    srcs: ["probe.cpp"],
+    shared_libs: ["libbinder_ndk"],
+    static_libs: ["android.hardware.security.rkp-V3-ndk"],
+}

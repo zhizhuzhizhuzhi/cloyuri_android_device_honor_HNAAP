@@ -1,0 +1,8 @@
+service touch_sampling /system_ext/bin/touch_sampling_service
+    class late_start
+    user system
+    group system
+    disabled
+
+on property:sys.boot_completed=1
+    start touch_sampling

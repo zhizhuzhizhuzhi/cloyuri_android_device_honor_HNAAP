@@ -4,11 +4,27 @@
     <integer name="config_defaultRefreshRate">185</integer>
     <integer name="config_defaultPeakRefreshRate">185</integer>
     <bool name="config_showNavigationBar">true</bool>
-    <!-- Standard compositor modes; do not advertise Xiaomi vendor color modes. -->
+    <!-- Stock HD217 calibration: STANDARD=260, ENHANCED=261. Intent 0 uses
+         native_mode instead of the calibrated STANDARD-sRGB/P3 tables. -->
     <integer-array name="config_availableColorModes">
+        <item>260</item>
+        <item>261</item>
+    </integer-array>
+    <integer-array name="config_mappedColorModes">
+        <item>260</item>
+        <item>261</item>
+        <item>261</item>
+        <item>260</item>
+    </integer-array>
+    <string name="config_vendorColorModesRestoreHint" translatable="false">honor_hd217</string>
+    <integer-array name="config_displayCompositionColorModes">
+        <item>260</item>
+        <item>261</item>
+    </integer-array>
+    <!-- Let content select sRGB or P3; do not force all frames into P3. -->
+    <integer-array name="config_displayCompositionColorSpaces">
         <item>0</item>
-        <item>1</item>
-        <item>2</item>
+        <item>0</item>
     </integer-array>
     <bool name="config_setColorTransformAccelerated">true</bool>
     <!-- Stock 155 product_h frameworkResOverlay, native 1272x2800 variant. -->
@@ -18,4 +34,25 @@
     <dimen name="rounded_corner_radius_bottom">34.4dp</dimen>
     <dimen name="status_bar_height_default">135px</dimen>
     <dimen name="status_bar_height_portrait">135px</dimen>
+
+    <!-- UI tuning for the HONOR WIN panel and gesture pipeline. -->
+    <integer name="config_cloyuriUdfpsBackgroundScalePercent">150</integer>
+    <bool name="config_cloyuriGlobalBlurPreferenceEnabled">true</bool>
+    <integer name="config_cloyuriOverviewTaskPoolInitialSize">20</integer>
+    <bool name="config_cloyuriSkipScreenshotOnHomeGesture">true</bool>
+    <bool name="config_cloyuriSmoothHomeGestureDrag">true</bool>
+    <string-array name="config_deviceSpecificSystemServices" translatable="false">
+        <item>org.cloyuri.honor.teeauth.HonorTeeAuthService</item>
+    </string-array>
+    <bool name="config_device_volte_available">true</bool>
+    <string-array name="config_cloyuriIgnoreWindowBrightnessPackages" translatable="false">
+        <item>com.hihonor.camera</item>
+    </string-array>
+    <string name="config_dozeComponent" translatable="false">com.android.systemui/com.android.systemui.doze.DozeService</string>
+    <bool name="config_dozePulsePickup">true</bool>
+    <bool name="config_dozePickupGestureEnabled">false</bool>
+    <bool name="config_dozeAlwaysOnDisplayAvailable">true</bool>
+    <bool name="config_dozeAlwaysOnEnabled">false</bool>
+    <item name="config_screenBrightnessDozeFloat" type="dimen" format="float">0.107</item>
+    <integer name="config_screenBrightnessDoze">28</integer>
 </resources>

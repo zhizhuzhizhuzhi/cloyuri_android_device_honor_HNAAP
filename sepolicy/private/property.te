@@ -9,3 +9,5 @@ get_prop(domain, vendor_exported_system_prop)
 get_prop(domain, vendor_exported_odm_prop)
 set_prop(vendor_init, vendor_exported_system_prop)
 set_prop(vendor_init, vendor_exported_odm_prop)
+
+system_internal_prop(cloyuri_honor_nfc_reset_prop)

@@ -1,11 +1,6 @@
-# Verified facts only. This is not yet a bootable target.
+# SPDX-License-Identifier: Apache-2.0
 DEVICE_PATH := device/honor/HNAAP
-TARGET_ARCH := arm64
-TARGET_ARCH_VARIANT := armv8-a
-TARGET_CPU_ABI := arm64-v8a
-TARGET_CPU_VARIANT := generic
-TARGET_BOARD_PLATFORM := canoe
-TARGET_BOOTLOADER_BOARD_NAME := canoe
+include device/cloyuri/sm8850-common/BoardConfigCommon.mk
 TARGET_NO_BOOTLOADER := true
 BOARD_BOOT_HEADER_VERSION := 4
 BOARD_INIT_BOOT_HEADER_VERSION := 4

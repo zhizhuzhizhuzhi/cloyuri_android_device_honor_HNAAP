@@ -1,0 +1,13 @@
+type touch_sampling, domain, coredomain;
+type touch_sampling_exec, exec_type, system_file_type, file_type;
+init_daemon_domain(touch_sampling)
+binder_use(touch_sampling)
+# Only this dedicated backend can use the OEM Aptouch command service.
+typeattribute touch_sampling touch_sampling_client;
+system_internal_prop(touch_sampling_config_prop)
+system_internal_prop(touch_sampling_status_prop)
+set_prop(system_app, touch_sampling_config_prop)
+set_prop(touch_sampling, touch_sampling_config_prop)
+set_prop(touch_sampling, touch_sampling_status_prop)
+get_prop(system_app, touch_sampling_status_prop)
+get_prop(touch_sampling, init_service_status_prop)

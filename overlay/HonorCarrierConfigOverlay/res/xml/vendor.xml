@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<carrier_config_list>
+    <!-- China Mobile: the stock IMS stack supports VoLTE on HNAAP. -->
+    <carrier_config cid="1435">
+        <boolean name="carrier_volte_available_bool" value="true" />
+    </carrier_config>
+    <!-- China Unicom: enable the device's stock VoLTE implementation. -->
+    <carrier_config cid="1436">
+        <boolean name="carrier_volte_available_bool" value="true" />
+    </carrier_config>
+    <!-- CTExcel UK SIM: verified VoLTE roaming on the stock HNAAP IMS stack. -->
+    <carrier_config mcc="234" mnc="33" spn="CTExcel">
+        <boolean name="carrier_volte_available_bool" value="true" />
+    </carrier_config>
+</carrier_config_list>

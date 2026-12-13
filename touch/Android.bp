@@ -1,0 +1,14 @@
+cc_binary {
+    name: "touch_sampling_service",
+    system_ext_specific: true,
+    srcs: ["touch_sampling.cpp"],
+    shared_libs: ["libbase", "libbinder", "libutils", "liblog"],
+    init_rc: ["touch_sampling.rc"],
+    cflags: ["-Wall", "-Wextra", "-Werror"],
+}
+
+prebuilt_etc {
+    name: "touch_sampling.conf",
+    system_ext_specific: true,
+    src: "touch_sampling.conf",
+}

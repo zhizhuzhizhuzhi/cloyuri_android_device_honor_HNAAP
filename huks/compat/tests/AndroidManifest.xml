@@ -1,0 +1,9 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="org.cloyuri.test.honoridentity" android:sharedUserId="android.uid.system">
+    <application android:label="Honor identity diagnostic" android:debuggable="true" android:directBootAware="true">
+        <receiver android:name=".IdentityReceiver" android:exported="false"
+            android:directBootAware="true" />
+    </application>
+    <instrumentation android:name=".IdentityRunner"
+        android:targetPackage="org.cloyuri.test.honoridentity" />
+</manifest>

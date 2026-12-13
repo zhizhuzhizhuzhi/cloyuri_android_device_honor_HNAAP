@@ -1,0 +1,5 @@
+# Only the device motion client subscribes to the OEM action HAL.
+type honor_pocket_app, domain, coredomain;
+app_domain(honor_pocket_app)
+platform_app_domain(honor_pocket_app)
+hal_client_domain(honor_pocket_app, hal_hnmotion)

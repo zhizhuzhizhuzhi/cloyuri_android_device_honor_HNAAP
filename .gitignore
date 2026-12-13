@@ -1,2 +1,12 @@
 __pycache__/
 *.py[cod]
+
+/display/qdcm_calib_data_160_490_6p83_1272_x_2800_project_HD217_ver_100.json
+
+/display/stock/DualSensorConfig.xml
+
+/display/stock/HnNormalizedBrightnessMapping_160_490_6p83_1272_x_2800_project_HD217_ver_100.xml
+
+/display/stock/LABCConfig_160_490_6p83_1272_x_2800_project_HD217_ver_100.xml
+
+/display/stock/display_160_490_6p83_1272_x_2800_project_HD217_ver_100.xml

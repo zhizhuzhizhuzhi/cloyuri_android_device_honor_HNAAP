@@ -1,0 +1,15 @@
+java_library {
+    name: "honor-huks-framework-compat",
+    srcs: ["src/**/*.java", "src/**/*.aidl"],
+    aidl: { local_include_dirs: ["src"] },
+    installable: true,
+}
+
+android_test {
+    name: "HonorDeviceIdentityTests",
+    srcs: ["src/com/hihonor/android/os/Build.java", "tests/**/*.java"],
+    manifest: "tests/AndroidManifest.xml",
+    platform_apis: true,
+    certificate: "platform",
+    test_suites: ["device-tests"],
+}

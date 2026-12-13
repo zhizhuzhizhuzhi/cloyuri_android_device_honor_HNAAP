@@ -1,0 +1,23 @@
+type cloyuri_honor_fan, domain, coredomain;
+type cloyuri_honor_fan_exec, exec_type, system_file_type, file_type;
+type sysfs_honor_fan_target, sysfs_type, fs_type;
+
+init_daemon_domain(cloyuri_honor_fan)
+system_internal_prop(cloyuri_honor_fan_prop)
+set_prop(system_app, cloyuri_honor_fan_prop)
+get_prop(cloyuri_honor_fan, cloyuri_honor_fan_prop)
+
+allow cloyuri_honor_fan sysfs:dir search;
+allow cloyuri_honor_fan sysfs_honor_fan_target:file rw_file_perms;
+allow cloyuri_honor_fan sysfs_thermal:dir r_dir_perms;
+allow cloyuri_honor_fan sysfs_thermal:file r_file_perms;
+allow init sysfs_honor_fan_target:file setattr;
+
+# Read-only capability/feedback nodes; keep OEM thermal HAL access after relabeling.
+type sysfs_honor_fan_info, sysfs_type, fs_type;
+allow cloyuri_honor_fan sysfs_honor_fan_info:file r_file_perms;
+allow hal_thermal_server sysfs_honor_fan_info:file r_file_perms;
+allow hal_thermal_server sysfs_honor_fan_target:file rw_file_perms;
+system_internal_prop(cloyuri_honor_fan_status_prop)
+set_prop(cloyuri_honor_fan, cloyuri_honor_fan_status_prop)
+get_prop(system_app, cloyuri_honor_fan_status_prop)

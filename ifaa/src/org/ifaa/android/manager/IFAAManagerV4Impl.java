@@ -12,8 +12,8 @@ import android.os.SystemProperties;
 import android.provider.Settings;
 import android.util.Log;
 
-import com.hihonor.hnpanpayservice.IHwIFAAService;
-import com.hihonor.hnpanpayservice.IHwIFAAServiceCallBack;
+import org.ifaa.android.manager.internal.IHwIFAAService;
+import org.ifaa.android.manager.internal.IHwIFAAServiceCallBack;
 
 import org.json.JSONObject;
 

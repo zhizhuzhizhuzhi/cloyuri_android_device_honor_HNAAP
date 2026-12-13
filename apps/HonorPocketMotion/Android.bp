@@ -1,0 +1,10 @@
+android_app {
+    name: "HonorPocketMotion",
+    system_ext_specific: true,
+    srcs: ["*.java"],
+    platform_apis: true,
+    certificate: "platform",
+    optional_uses_libs: ["framework-magic"],
+    dex_preopt: { enabled: false },
+    optimize: { enabled: false },
+}

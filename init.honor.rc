@@ -8,3 +8,10 @@ on post-fs-data
     mkdir /data/misc/hwpki 0770 system system
     mkdir /data/misc/hwpki/huks 0770 system system
     restorecon_recursive /data/misc/hwpki
+
+# Clear debug settings inherited from earlier builds after persistent properties load.
+on load_persist_props_action && property:persist.sys.cloyuri.nfc_debug_reset=false
+    setprop persist.nfc.debug_enabled false
+    setprop persist.nfc.vendor_debug_enabled false
+    setprop persist.nfc.snoop_log_mode filtered
+    setprop persist.sys.cloyuri.nfc_debug_reset true

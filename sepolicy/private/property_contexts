@@ -2,3 +2,15 @@ htee.version u:object_r:htee_version_prop:s0 exact string
 vendor.camera.aux.packagelist u:object_r:vendor_camera_prop:s0 exact string
 ro.vendor.qti.va_aosp.support u:object_r:vendor_exported_system_prop:s0 exact bool
 ro.vendor.qti.va_odm.support u:object_r:vendor_exported_odm_prop:s0 exact bool
+persist.sys.cloyuri.fan.target u:object_r:cloyuri_honor_fan_prop:s0 exact int
+sys.cloyuri.fan. u:object_r:cloyuri_honor_fan_status_prop:s0 prefix string
+
+persist.sys.touch_sampling_rate u:object_r:touch_sampling_config_prop:s0 exact int
+sys.touch_sampling. u:object_r:touch_sampling_status_prop:s0 prefix string
+sys.charging_control.bypass u:object_r:charging_control_config_prop:s0 exact bool
+persist.sys.charging_control.limit u:object_r:charging_control_config_prop:s0 exact int
+sys.charging_control. u:object_r:charging_control_status_prop:s0 prefix string
+sys.charging_control.test_enabled u:object_r:charging_control_config_prop:s0 exact bool
+
+ro.cloyuri.compat.preserve_vibration_waveforms u:object_r:exported_default_prop:s0 exact bool
+persist.sys.cloyuri.nfc_debug_reset u:object_r:cloyuri_honor_nfc_reset_prop:s0 exact bool

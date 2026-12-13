@@ -1,0 +1,13 @@
+<resources>
+    <string name="honor_color_mode_standard">Standard</string>
+    <string name="honor_color_mode_vivid">Vivid</string>
+    <string-array name="config_color_mode_options_strings" translatable="false">
+        <item>@string/honor_color_mode_standard</item>
+        <item>@string/honor_color_mode_vivid</item>
+    </string-array>
+    <integer-array name="config_color_mode_options_values" translatable="false">
+        <item>260</item>
+        <item>261</item>
+    </integer-array>
+    <bool name="config_cloyuri_show_fan_control">true</bool>
+</resources>

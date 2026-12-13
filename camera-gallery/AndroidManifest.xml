@@ -1,0 +1,17 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.android.gallery3d">
+    <queries><package android:name="com.google.android.apps.photos" /></queries>
+    <application android:label="Camera gallery bridge" android:allowBackup="false"
+        android:theme="@android:style/Theme.Translucent.NoTitleBar">
+        <activity android:name=".CameraReviewActivity" android:exported="true"
+            android:excludeFromRecents="true">
+            <intent-filter>
+                <action android:name="com.hihonor.gallery.action.VIEW_PHOTO_IN_VERTICALFOLDED_FROM_HWCAMERA" />
+                <action android:name="com.hihonor.gallery.action.VIEW_PHOTO_FULL_ROTATION_FROM_HWCAMERA" />
+                <action android:name="com.hihonor.gallery.action.VIEW_PHOTO_LOCK_ROTATION_FROM_HWCAMERA" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:scheme="content" android:host="media" android:mimeType="image/*" />
+                <data android:mimeType="video/*" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

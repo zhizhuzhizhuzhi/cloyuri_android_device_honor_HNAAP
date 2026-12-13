@@ -1,0 +1,26 @@
+{
+  "display/qdcm_calib_data_160_490_6p83_1272_x_2800_project_HD217_ver_100.json": {
+    "bytes": 480350,
+    "sha256": "a57a63fd49893e170953bff7ed334bb72aaec7e662279c188cc3932128f8cdf8"
+  },
+  "display/runtime/honor-lux.jar": {
+    "bytes": 769624,
+    "sha256": "81e4d68485cb8e0a680d191d6d0ff835bc1625dd9fe3bcd8b32a5422669e926f"
+  },
+  "display/stock/DualSensorConfig.xml": {
+    "bytes": 2628,
+    "sha256": "67e769886c7fdeea54d3f4adb98f306c3ffcffbd63f9c5b47e688c2d41a48295"
+  },
+  "display/stock/HnNormalizedBrightnessMapping_160_490_6p83_1272_x_2800_project_HD217_ver_100.xml": {
+    "bytes": 76465,
+    "sha256": "fb6bb3d382c59897aae79fafadbc8c72e8c31269e066aa91fc4475f6c6306c48"
+  },
+  "display/stock/LABCConfig_160_490_6p83_1272_x_2800_project_HD217_ver_100.xml": {
+    "bytes": 50052,
+    "sha256": "93032768c82525370fe0eb2249c643fe6ddaa9f268dd82100f99567aa508f3c5"
+  },
+  "display/stock/display_160_490_6p83_1272_x_2800_project_HD217_ver_100.xml": {
+    "bytes": 684,
+    "sha256": "97c712af05e3856a634398506f3326060ae870b479b2de5b353c1e3fdb789900"
+  }
+}

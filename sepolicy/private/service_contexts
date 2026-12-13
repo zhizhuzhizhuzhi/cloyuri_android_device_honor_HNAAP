@@ -11,3 +11,7 @@ vendor.qspmsvc u:object_r:vendor_perf_service:s0
 # Honor HUKS/SOTER keystore service hosted by com.hihonor.securityserver.
 com.hihonor.security.IHwKeystoreService u:object_r:honor_keystore_service:s0
 securityserver u:object_r:securityserver_service:s0
+honor_device_identity u:object_r:honor_device_identity_service:s0
+
+# QTI AIDL audio parameter adapter hosted by audioserver.
+android.media.audio.IHalAdapterVendorExtension/default u:object_r:audioserver_service:s0

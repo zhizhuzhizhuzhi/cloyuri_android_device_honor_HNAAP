@@ -1,0 +1,10 @@
+service cloyuri_honor_fan /system_ext/bin/cloyuri_honor_fan
+    class late_start
+    user system
+    group system
+    disabled
+
+on property:sys.boot_completed=1
+    # Keep the dedicated genfscon labels; OEM file_contexts uses sysfs_pg here.
+    chown system system /sys/devices/virtual/hn_thermal/fan/fan_target_rpm
+    start cloyuri_honor_fan

@@ -1,0 +1,6 @@
+android_app {
+    name: "HonorCameraGalleryBridge",
+    srcs: ["src/**/*.java"],
+    sdk_version: "current",
+    system_ext_specific: true,
+}

@@ -33,3 +33,6 @@ PRODUCT_SOURCE_ROOT_DIRS += -device/xiaomi -vendor/xiaomi
 # Stock vendor supplies GNSS; generic QTI regular/wearable variants collide.
 PRODUCT_SOURCE_ROOT_DIRS += -hardware/qcom/gps
 PRODUCT_SOURCE_ROOT_DIRS += -vendor/qcom/common/vendor/gps-legacy
+
+# The SM8850 CAF stack belongs to the independent pudding product.
+PRODUCT_SOURCE_ROOT_DIRS += -device/xiaomi/pudding -device/xiaomi/sm8850-common -vendor/xiaomi/pudding -vendor/xiaomi/sm8850-common -hardware/qcom-caf -vendor/qcom/sm8850 -hardware/xiaomi-telephony -vendor/qcom/opensource/libvmmem -vendor/qcom/opensource/libqspa -vendor/qcom/opensource/interfaces/fm/aidl

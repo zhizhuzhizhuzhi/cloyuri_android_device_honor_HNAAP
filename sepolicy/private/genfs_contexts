@@ -1,0 +1,5 @@
+genfscon sysfs /devices/virtual/hn_thermal/fan/fan_target_rpm u:object_r:sysfs_honor_fan_target:s0
+genfscon sysfs /devices/virtual/hn_thermal/fan/fan_min_rpm u:object_r:sysfs_honor_fan_info:s0
+genfscon sysfs /devices/virtual/hn_thermal/fan/fan_max_rpm u:object_r:sysfs_honor_fan_info:s0
+genfscon sysfs /devices/virtual/hn_thermal/fan/fan_speed_rpm u:object_r:sysfs_honor_fan_info:s0
+genfscon sysfs /devices/virtual/hw_power/interface/enable_charger u:object_r:sysfs_charging_control:s0

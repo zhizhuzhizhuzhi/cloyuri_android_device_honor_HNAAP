@@ -1,0 +1,3 @@
+# Device interface consumed by the paired stock-vendor policy adapter.
+attribute touch_sampling_client;
+expandattribute touch_sampling_client false;

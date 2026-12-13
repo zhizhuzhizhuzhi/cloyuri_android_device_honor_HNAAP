@@ -1,1 +1,7 @@
 user=_app isPrivApp=true name=com.hihonor.camera domain=honor_camera_app type=privapp_data_file levelFrom=user
+
+# QTI IMS uses android.uid.qtiphone on this product; retain the radio domain.
+user=_app seinfo=platform isPrivApp=true name=org.codeaurora.ims domain=radio type=radio_data_file levelFrom=user
+user=_app seinfo=platform isPrivApp=true name=com.qti.phone domain=radio type=radio_data_file levelFrom=user
+user=_app seinfo=platform isPrivApp=true name=com.qualcomm.qti.telephonyservice domain=radio type=radio_data_file levelFrom=user
+user=_app seinfo=platform name=org.cloyuri.honor.motion domain=honor_pocket_app type=app_data_file levelFrom=all
